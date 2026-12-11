@@ -31,9 +31,7 @@ build {
 
   provisioner "shell" {
         scripts = concat(var.user_scripts, [
-          "${path.root}/configs/init.sh",
           "${path.root}/configs/custom.sh",
-          "${path.root}/configs/install-nsupdate-key.sh",
           "${path.root}/configs/cleanup.sh",
         ])
   }

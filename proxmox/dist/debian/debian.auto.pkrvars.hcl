@@ -1,0 +1,24 @@
+pve_node     = "pve-38"
+
+cloud_init_storage_pool = "proxmox"
+disk_storage_pool       = "proxmox"
+efi_storage_pool        = "proxmox"
+
+disk_size = "6G"
+memory    = 4096
+swap_size = 2048
+vcpu      = 4
+
+net_bridge = "vmbr0"
+
+ssh_keypair_name     = "id_ed25519"
+ssh_private_key_file = "~/.ssh/id_ed25519"
+ssh_public_key_file  = "~/.ssh/id_ed25519.pub"
+
+vm_id = {
+  "debian13" = 400
+}
+
+vm_template = {
+  "debian13" = "debian"
+}

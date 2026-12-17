@@ -1,0 +1,4 @@
+pve_api_url  = "https://<pve-ip>/api2/json"
+pve_username = "root@pam!packer"
+pve_token    = ""
+pve_node     = "pve"

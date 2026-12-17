@@ -1,6 +1,6 @@
 build {
     source "proxmox-iso.image" {
-        name         = "deb-k3s"
+        name         = "debian-k3s"
         boot_command = var.boot_cmd_debian_efi
         boot_wait    = var.boot_wait
 

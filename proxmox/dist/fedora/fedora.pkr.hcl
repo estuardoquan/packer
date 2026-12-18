@@ -1,6 +1,6 @@
 build {
     source "proxmox-iso.image" {
-        name         = "f44"
+        name         = "fedora"
         boot_command = var.boot_cmd_fedora
         boot_wait    = var.boot_wait
         
@@ -25,7 +25,7 @@ build {
             unmount = var.unmount_iso
         }
         
-        template_name = "f44-se"
+        template_name = var.vm_template
         vm_id         = var.vm_id["fedora44"]
   }
 

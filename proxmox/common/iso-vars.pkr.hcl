@@ -29,18 +29,18 @@ variable "apt_proxy_https" {
 variable "iso_url" {
   type = map(string)
   default = {
-    "alpine3"  = "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-virt-3.24.1-x86_64.iso"
-    "debian13" = "https://cdimage.debian.org/cdimage/archive/13.7.0/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso"
-    "fedora45" = "https://download.fedoraproject.org/pub/fedora/linux/releases/45/Server/x86_64/iso/Fedora-Server-netinst-x86_64-45-1.4.iso"
+    "alpine"  = "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-virt-3.24.1-x86_64.iso"
+    "debian" = "https://cdimage.debian.org/cdimage/archive/13.7.0/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso"
+    "fedora" = "https://download.fedoraproject.org/pub/fedora/linux/releases/45/Server/x86_64/iso/Fedora-Server-netinst-x86_64-45-1.4.iso"
   }
 }
 
 variable "iso_checksum" {
   type = map(string)
   default = {
-    "alpine3"  = "file:https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-virt-3.24.1-x86_64.iso.sha256"
-    "debian13" = "file:https://cdimage.debian.org/cdimage/archive/13.7.0/amd64/iso-cd/SHA256SUMS"
-    "fedora45" = "file:https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Server/x86_64/iso/Fedora-Server-45-1.4-x86_64-CHECKSUM"
+    "alpine"  = "file:https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-virt-3.24.1-x86_64.iso.sha256"
+    "debian" = "file:https://cdimage.debian.org/cdimage/archive/13.7.0/amd64/iso-cd/SHA256SUMS"
+    "fedora" = "file:https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Server/x86_64/iso/Fedora-Server-45-1.4-x86_64-CHECKSUM"
   }
 }
 
@@ -58,18 +58,18 @@ variable "os" {
 variable "vm_id" {
   type = map(number)
   default = {
-    "alpine3"  = 200
-    "debian13" = 400
-    "fedora45" = 300
+    "alpine"  = 200
+    "debian" = 400
+    "fedora" = 300
   }
 }
 
 variable "vm_template" {
   type = map(string)
   default = {
-    "alpine3"  = ""
-    "debian13" = ""
-    "fedora45" = ""
+    "alpine"  = ""
+    "debian" = ""
+    "fedora" = ""
   }
 }
 

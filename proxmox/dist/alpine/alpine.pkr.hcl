@@ -18,15 +18,15 @@ build {
         }
 
         boot_iso {
-            iso_checksum     = var.iso_checksum["alpine3"]
+            iso_checksum     = var.iso_checksum["alpine"]
             iso_download_pve = var.iso_download_pve
             iso_storage_pool = var.iso_storage_pool
-            iso_url          = var.iso_url["alpine3"]
+            iso_url          = var.iso_url["alpine"]
             unmount          = var.unmount_iso
         }
 
-        template_name = var.vm_template["alpine3"]
-        vm_id         = var.vm_id["alpine3"]
+        template_name = var.vm_template["alpine"]
+        vm_id         = var.vm_id["alpine"]
     }
 
     provisioner "shell" {

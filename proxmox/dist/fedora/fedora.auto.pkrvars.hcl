@@ -16,9 +16,9 @@ ssh_private_key_file = "~/.ssh/id_ed25519"
 ssh_public_key_file  = "~/.ssh/id_ed25519.pub"
 
 vm_id = {
-  "fedora44" = 399 
+  "fedora" = 399 
 }
 
 vm_template = {
-  "fedora44" = "fedora"
+  "fedora" = "fedora"
 }

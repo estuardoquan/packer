@@ -16,9 +16,9 @@ ssh_private_key_file = "~/.ssh/id_ed25519"
 ssh_public_key_file  = "~/.ssh/id_ed25519.pub"
 
 vm_id = {
-  "alpine3" = 200
+  "alpine" = 200
 }
 
 vm_template = {
-  "alpine3" = "alpine"
+  "alpine" = "alpine"
 }

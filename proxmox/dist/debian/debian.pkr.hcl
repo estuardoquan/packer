@@ -18,15 +18,15 @@ build {
         }
 
         boot_iso {
-            iso_checksum     = var.iso_checksum["debian13"]
+            iso_checksum     = var.iso_checksum["debian"]
             iso_download_pve = var.iso_download_pve
             iso_storage_pool = var.iso_storage_pool
-            iso_url          = var.iso_url["debian13"]
+            iso_url          = var.iso_url["debian"]
             unmount          = var.unmount_iso
         }
 
-        template_name = var.vm_template["debian13"]
-        vm_id         = var.vm_id["debian13"]
+        template_name = var.vm_template["debian"]
+        vm_id         = var.vm_id["debian"]
     }
 
     provisioner "shell" {

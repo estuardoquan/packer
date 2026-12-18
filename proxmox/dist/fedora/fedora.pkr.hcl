@@ -18,15 +18,15 @@ build {
         }
         
         boot_iso {
-            iso_checksum = var.iso_checksum["fedora44"]
+            iso_checksum = var.iso_checksum["fedora"]
             iso_download_pve = var.iso_download_pve
             iso_storage_pool = var.iso_storage_pool
-            iso_url = var.iso_url["fedora44"]
+            iso_url = var.iso_url["fedora"]
             unmount = var.unmount_iso
         }
         
-        template_name = var.vm_template["fedora44"]
-        vm_id         = var.vm_id["fedora44"]
+        template_name = var.vm_template["fedora"]
+        vm_id         = var.vm_id["fedora"]
   }
 
   provisioner "shell" {

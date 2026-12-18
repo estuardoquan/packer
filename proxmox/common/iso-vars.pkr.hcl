@@ -30,14 +30,8 @@ variable "iso_url" {
   type = map(string)
   default = {
     "alpine3"  = "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-virt-3.24.1-x86_64.iso"
-    "debian11" = "https://get.debian.org/images/archive/11.11.0/amd64/iso-cd/debian-11.11.0-amd64-netinst.iso"
-    "debian12" = "https://get.debian.org/images/archive/12.13.0/amd64/iso-cd/debian-12.13.0-amd64-netinst.iso"
     "debian13" = "https://cdimage.debian.org/cdimage/archive/13.7.0/amd64/iso-cd/debian-13.7.0-amd64-netinst.iso"
-    "fedora42" = "https://download.fedoraproject.org/pub/fedora/linux/releases/42/Server/x86_64/iso/Fedora-Server-netinst-x86_64-42-1.1.iso"
-    "fedora43" = "https://download.fedoraproject.org/pub/fedora/linux/releases/43/Server/x86_64/iso/Fedora-Server-netinst-x86_64-43-1.6.iso"
-    "fedora44" = "https://download.fedoraproject.org/pub/fedora/linux/releases/44/Server/x86_64/iso/Fedora-Server-netinst-x86_64-44-1.7.iso"
-    "ubuntu22" = "https://releases.ubuntu.com/22.04/ubuntu-22.04.5-live-server-amd64.iso"
-    "ubuntu24" = "https://releases.ubuntu.com/24.04/ubuntu-24.04.3-live-server-amd64.iso"
+    "fedora45" = "https://download.fedoraproject.org/pub/fedora/linux/releases/45/Server/x86_64/iso/Fedora-Server-netinst-x86_64-45-1.4.iso"
   }
 }
 
@@ -45,14 +39,8 @@ variable "iso_checksum" {
   type = map(string)
   default = {
     "alpine3"  = "file:https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-virt-3.24.1-x86_64.iso.sha256"
-    "debian11" = "file:https://get.debian.org/images/archive/11.11.0/amd64/iso-cd/SHA256SUMS"
-    "debian12" = "file:https://get.debian.org/images/archive/12.13.0/amd64/iso-cd/SHA256SUMS"
     "debian13" = "file:https://cdimage.debian.org/cdimage/archive/13.7.0/amd64/iso-cd/SHA256SUMS"
-    "fedora42" = "file:https://download.fedoraproject.org/pub/fedora/linux/releases/42/Server/x86_64/iso/Fedora-Server-42-1.1-x86_64-CHECKSUM"
-    "fedora43" = "file:https://download.fedoraproject.org/pub/fedora/linux/releases/43/Server/x86_64/iso/Fedora-Server-43-1.6-x86_64-CHECKSUM"
-    "fedora44" = "file:https://download.fedoraproject.org/pub/fedora/linux/releases/44/Server/x86_64/iso/Fedora-Server-44-1.7-x86_64-CHECKSUM"
-    "ubuntu22" = "file:https://releases.ubuntu.com/22.04/SHA256SUMS"
-    "ubuntu24" = "file:https://releases.ubuntu.com/24.04/SHA256SUMS"
+    "fedora45" = "file:https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Server/x86_64/iso/Fedora-Server-45-1.4-x86_64-CHECKSUM"
   }
 }
 
@@ -70,14 +58,9 @@ variable "os" {
 variable "vm_id" {
   type = map(number)
   default = {
-    "alpine3"  = 0
-    "debian11" = 0
-    "debian12" = 0
-    "debian13" = 0
-    "fedora42" = 0
-    "fedora43" = 0
-    "ubuntu22" = 0
-    "ubuntu24" = 0
+    "alpine3"  = 200
+    "debian13" = 400
+    "fedora45" = 300
   }
 }
 
@@ -85,13 +68,8 @@ variable "vm_template" {
   type = map(string)
   default = {
     "alpine3"  = ""
-    "debian11" = ""
-    "debian12" = ""
     "debian13" = ""
-    "fedora42" = ""
-    "fedora43" = ""
-    "ubuntu22" = ""
-    "ubuntu24" = ""
+    "fedora45" = ""
   }
 }
 
@@ -150,19 +128,6 @@ variable "boot_cmd_fedora" {
     "<down><down><down><left>",
     " hostname=fedora",
     " inst.ks=http://{{.HTTPIP}}:{{.HTTPPort}}/anaconda-ks.cfg <wait><f10>"
-  ]
-}
-
-variable "boot_cmd_ubuntu22" {
-  description = "Boot command for Ubuntu 22 & 24"
-  type        = list(string)
-  default = [
-    "c",
-    "linux /casper/vmlinuz --- autoinstall 'ds=nocloud-net;s=http://{{ .HTTPIP }}:{{ .HTTPPort }}/' ",
-    "<enter><wait>",
-    "initrd /casper/initrd",
-    "<enter><wait>",
-    "boot<enter>"
   ]
 }
 

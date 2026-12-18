@@ -3,6 +3,7 @@ pve_node     = "pve-38"
 cloud_init_storage_pool = "proxmox"
 disk_storage_pool       = "proxmox"
 efi_storage_pool        = "proxmox"
+iso_storage_pool        = "proxmox"
 
 disk_size = "8G"
 memory    = 4096

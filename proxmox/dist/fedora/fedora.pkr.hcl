@@ -25,7 +25,7 @@ build {
             unmount = var.unmount_iso
         }
         
-        template_name = var.vm_template
+        template_name = var.vm_template["fedora44"]
         vm_id         = var.vm_id["fedora44"]
   }
 

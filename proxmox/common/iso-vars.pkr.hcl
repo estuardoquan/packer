@@ -126,7 +126,6 @@ variable "boot_cmd_fedora" {
     "<up>",
     "e",
     "<down><down><down><left>",
-    " hostname=fedora",
     " inst.ks=http://{{.HTTPIP}}:{{.HTTPPort}}/anaconda-ks.cfg <wait><f10>"
   ]
 }

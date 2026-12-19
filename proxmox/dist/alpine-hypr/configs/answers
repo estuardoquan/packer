@@ -1,0 +1,16 @@
+KEYMAPOPTS="us us"
+HOSTNAMEOPTS="-n ${var.vm_template["alpine"]}"
+INTERFACESOPTS="auto lo
+iface lo inet loopback
+
+auto eth0
+iface eth0 inet dhcp
+"
+TIMEZONEOPTS="-z UTC"
+PROXYOPTS="none"
+APKREPOSOPTS="-1 -c"
+SSHDOPTS="openssh"
+NTPOPTS="chrony"
+DISKOPTS="-L -s ${var.swap_size} -m sys /dev/sda"
+USEROPTS="-a -u -g audio,video,netdev ${var.ssh_username}"
+ROOTSSHKEY="${ssh_public_key}"

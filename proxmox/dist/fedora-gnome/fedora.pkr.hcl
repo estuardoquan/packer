@@ -1,6 +1,6 @@
 build {
     source "proxmox-iso.image" {
-        name         = "fedora-hypr"
+        name         = "fedora-gnome"
         boot_command = var.boot_cmd_fedora
         boot_wait    = var.boot_wait
         
@@ -32,7 +32,7 @@ build {
   provisioner "shell" {
         scripts = concat(var.user_scripts, [
           "${path.root}/configs/custom.sh",
-          "${path.root}/configs/setup-hyprland.sh",
+          "${path.root}/configs/setup-gnome.sh",
           "${path.root}/configs/cleanup.sh",
         ])
   }

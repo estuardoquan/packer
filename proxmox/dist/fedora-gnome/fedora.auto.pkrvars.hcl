@@ -21,5 +21,5 @@ vm_id = {
 }
 
 vm_template = {
-  "fedora" = "fedora-hypr"
+  "fedora" = "fedora-gnome"
 }

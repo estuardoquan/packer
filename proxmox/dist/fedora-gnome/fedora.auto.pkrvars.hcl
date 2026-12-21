@@ -5,7 +5,7 @@ disk_storage_pool       = "proxmox"
 efi_storage_pool        = "proxmox"
 iso_storage_pool        = "proxmox"
 
-disk_size = "10G"
+disk_size = "12G"
 memory    = 4096
 swap_size = 2048
 vcpu      = 4

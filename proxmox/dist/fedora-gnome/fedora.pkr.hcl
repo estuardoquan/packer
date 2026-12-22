@@ -24,6 +24,11 @@ build {
             iso_url = var.iso_url["fedora"]
             unmount = var.unmount_iso
         }
+
+        vga {
+            type   = "qxl"
+            memory = 32
+        }
         
         template_name = var.vm_template["fedora"]
         vm_id         = var.vm_id["fedora"]

@@ -1,0 +1,28 @@
+#cloud-config
+hostname: ${hostname}
+fqdn: ${hostname}
+manage_etc_hosts: true
+
+%{ if length(users) > 0 ~}
+users:
+%{ for name, user in users ~}
+  - name: ${name}
+    groups: ${jsonencode(user.groups)}
+    shell: ${startswith(user.shell, "/") ? user.shell : "/bin/${user.shell}"}
+    lock_passwd: ${user.lock_passwd}
+%{ if user.hashed_passwd != null ~}
+    hashed_passwd: ${jsonencode(user.hashed_passwd)}
+%{ endif ~}
+    ssh_authorized_keys: ${jsonencode(user.ssh_authorized_keys)}
+%{ endfor ~}
+%{ endif ~}
+
+package_update: true
+
+%{ if length(packages) > 0 ~}
+packages: ${jsonencode(packages)}
+%{ endif ~}
+
+%{ if length(runcmd) > 0 ~}
+runcmd: ${jsonencode(runcmd)}
+%{ endif ~}

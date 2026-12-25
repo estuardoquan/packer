@@ -1,0 +1,1 @@
+../../common/linode-image.pkr.hcl

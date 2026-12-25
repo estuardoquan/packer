@@ -1,0 +1,1 @@
+../../common/linode-vars.pkr.hcl
